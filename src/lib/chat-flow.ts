@@ -63,8 +63,8 @@ export function wantsMore(text: string) {
   // 앞부분이 "더 / 좀 더 / 다른 거(도) / 또" 로 시작하는 짧은 말만. "월세 지원 더 있어?"처럼 주제가 붙으면 새로 찾는다
   return /^(좀더|더|다른(거|것|정책)?(도|은|는)?|또)(더)?(보여|알려|추천|있|없|줘|주세요|요|\?|$)/.test(t);
 }
-/** 무료 서버가 잠들어 있다가 깨어날 때 보여줄 문구 */
-export const SLOW_NOTICE = "서버를 깨우는 중이에요. 처음엔 1분쯤 걸릴 수 있어요";
+/** 응답이 늦을 때 보여줄 문구 */
+export const SLOW_NOTICE = "잠시만 기다려 주세요";
 
 export const CHIP_MORE = "다른 정책 더 보기";
 export const CHIP_REANSWER = "답변 다시 고르기";

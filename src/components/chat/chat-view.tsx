@@ -234,7 +234,7 @@ export function ChatView({ initialQuery }: { initialQuery?: string }) {
     let settled = false;
     const guarded = work.finally(() => { settled = true; });
     guarded.catch(() => {}); // 실패는 아래에서 처리 — 대기 중 미처리 거부 경고 방지
-    // 응답이 오래 걸리면(무료 서버가 잠들어 있던 경우) 기다리는 이유를 알려준다
+    // 응답이 오래 걸리면 잠시 기다려 달라고 알려준다
     const slow = setTimeout(() => {
       if (!settled && token === runToken.current) patch(id, { steps: [...steps.slice(0, -1), SLOW_NOTICE], active: steps.length - 1 });
     }, 6000);
